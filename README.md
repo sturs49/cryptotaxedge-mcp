@@ -1,4 +1,6 @@
 # CryptoTaxEdge MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-sturs49-cryptotaxedge-mcp-b771435b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-sturs49-cryptotaxedge-mcp-b771435b)
+
 
 **US tax classification for on-chain transactions, as an MCP server.** Submit transaction
 hashes and get back the canonical event category, the US tax treatment with cited
